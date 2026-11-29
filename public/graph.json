@@ -731,6 +731,12 @@
       "title": "Apple Developer Program の証明書・プロファイル・Keys まとめ",
       "path": "/presentations/2026/11-20/takashi",
       "author": "takashi"
+    },
+    {
+      "id": "/presentations/2026/11-25/kazukichi",
+      "title": "ラズパイとミニPCでキオスク端末を構築する",
+      "path": "/presentations/2026/11-25/kazukichi",
+      "author": "kazukichi"
     }
   ],
   "links": [
@@ -997,6 +1003,14 @@
     {
       "source": "/presentations/2026/11-20/takashi",
       "target": "/presentations/2025/10-08/takashi"
+    },
+    {
+      "source": "/presentations/2026/11-25/kazukichi",
+      "target": "/presentations/2026/10-05/kazukichi"
+    },
+    {
+      "source": "/presentations/2026/11-25/kazukichi",
+      "target": "/presentations/2026/10-22/kazukichi"
     }
   ]
 }
