@@ -737,6 +737,12 @@
       "title": "ラズパイとミニPCでキオスク端末を構築する",
       "path": "/presentations/2026/11-25/kazukichi",
       "author": "kazukichi"
+    },
+    {
+      "id": "/presentations/2026/12-03/kazukichi",
+      "title": "CLIでインディーズCDをFLAC化する",
+      "path": "/presentations/2026/12-03/kazukichi",
+      "author": "kazukichi"
     }
   ],
   "links": [
