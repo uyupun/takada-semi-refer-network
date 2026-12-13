@@ -743,6 +743,12 @@
       "title": "CLIでインディーズCDをFLAC化する",
       "path": "/presentations/2026/12-03/kazukichi",
       "author": "kazukichi"
+    },
+    {
+      "id": "/presentations/2026/12-08/kazukichi",
+      "title": "dependabot-auto-merge - Dependabot PRの自動マージアクション",
+      "path": "/presentations/2026/12-08/kazukichi",
+      "author": "kazukichi"
     }
   ],
   "links": [
@@ -1017,6 +1023,10 @@
     {
       "source": "/presentations/2026/11-25/kazukichi",
       "target": "/presentations/2026/10-22/kazukichi"
+    },
+    {
+      "source": "/presentations/2026/12-08/kazukichi",
+      "target": "/presentations/2026/05-28/kazukichi"
     }
   ]
 }
