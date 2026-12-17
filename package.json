@@ -28,6 +28,6 @@
   "dependencies": {
     "force-graph": "1.52.1",
     "node-html-parser": "9.0.22",
-    "tsx": "4.23.15"
+    "tsx": "4.23.16"
   }
 }
