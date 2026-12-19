@@ -8,6 +8,6 @@
 $ mise trust
 $ mise install
 $ npm install
-$ npm run prepare  # ignore-scripts のため、git フック(lefthook)は手動で入れる
+$ npm run prepare  # ignore-scripts=true のため npm install では実行されない
 $ npm run dev
 ```
