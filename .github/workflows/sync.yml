@@ -14,6 +14,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Setup mise
         uses: jdx/mise-action@v5
@@ -36,8 +38,14 @@ jobs:
         run: npm run sync
 
       - name: Commit and push if changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add public/graph.json
-          git diff --cached --quiet || git commit -m "chore(data): sync graph data" && git push
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): sync graph data"
+            # checkout では認証情報を残さないため、push のときだけトークンを渡す
+            git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
+          fi
