@@ -9,6 +9,8 @@ updates:
       - dependency-type: "direct"
     versioning-strategy: "increase"
     rebase-strategy: "auto"
+    cooldown:
+      default-days: 7
     groups:
       # vite-plugin-svelte は svelte と vite の両方に peer 依存するため一緒に上げる
       svelte:
@@ -23,3 +25,5 @@ updates:
       interval: "weekly"
     open-pull-requests-limit: 20
     rebase-strategy: "auto"
+    cooldown:
+      default-days: 7
