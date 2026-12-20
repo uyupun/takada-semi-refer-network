@@ -749,6 +749,18 @@
       "title": "dependabot-auto-merge - Dependabot PRの自動マージアクション",
       "path": "/presentations/2026/12-08/kazukichi",
       "author": "kazukichi"
+    },
+    {
+      "id": "/presentations/2026/12-15/kazukichi",
+      "title": "理想の外付けSSDをつくろう",
+      "path": "/presentations/2026/12-15/kazukichi",
+      "author": "kazukichi"
+    },
+    {
+      "id": "/presentations/2026/12-15/takashi",
+      "title": "Chrome 拡張への公開",
+      "path": "/presentations/2026/12-15/takashi",
+      "author": "takashi"
     }
   ],
   "links": [
