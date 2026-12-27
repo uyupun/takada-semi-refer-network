@@ -761,6 +761,18 @@
       "title": "Chrome 拡張への公開",
       "path": "/presentations/2026/12-15/takashi",
       "author": "takashi"
+    },
+    {
+      "id": "/presentations/2026/12-22/kazukichi",
+      "title": "CSSでタイツのデニールを表現する ─ PostCSSとPaint API",
+      "path": "/presentations/2026/12-22/kazukichi",
+      "author": "kazukichi"
+    },
+    {
+      "id": "/presentations/2026/12-22/takashi",
+      "title": "カメラで撮った写真を iPad で見る Flutter アプリを作る",
+      "path": "/presentations/2026/12-22/takashi",
+      "author": "takashi"
     }
   ],
   "links": [
