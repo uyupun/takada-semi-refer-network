@@ -8,13 +8,22 @@ on:
     # GITHUB_TOKENによるpushではpushイベントが発火しないため、mainへpushするワークフローの完了を契機にする
     workflows:
       - Sync graph data
-      - Dependabot auto-merge
+      - CI
     types:
       - completed
+    # Sync graph data は main で、CI は Dependabot の PR のブランチで動く
+    branches:
+      - main
+      - 'dependabot/**'
   workflow_dispatch:
 
 permissions:
   contents: read
+
+# デプロイが重なると失敗するため、実行中のものが終わるまで待たせる
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   build:
