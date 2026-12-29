@@ -1,7 +1,7 @@
 pre-commit:
   commands:
     check-fix:
-      glob: "*.{ts,mjs,svelte}"
+      glob: "*.{ts,mjs,js,svelte}"
       run: npm run check:fix -- {staged_files}
       stage_fixed: true
     actionlint:
