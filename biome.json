@@ -6,7 +6,7 @@
     "useIgnoreFile": true
   },
   "files": {
-    "includes": ["**/*.ts", "**/*.mjs", "**/*.svelte"]
+    "includes": ["**/*.ts", "**/*.mjs", "**/*.js", "**/*.svelte"]
   },
   "formatter": {
     "enabled": true,
