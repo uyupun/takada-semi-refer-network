@@ -15,14 +15,14 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
-    "@sveltejs/vite-plugin-svelte": "7.3.3",
+    "@sveltejs/vite-plugin-svelte": "7.4.0",
     "@tsconfig/svelte": "5.0.9",
     "@types/node": "26.6.12",
     "lefthook": "2.3.3",
-    "svelte": "5.61.1",
+    "svelte": "5.63.0",
     "svelte-check": "4.8.1",
     "typescript": "5.9.3",
-    "vite": "8.4.4"
+    "vite": "8.4.6"
   },
   "dependencies": {
     "force-graph": "1.52.1",
